@@ -1,0 +1,26 @@
+info:
+  name: PUT/alunos
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: http://127.0.0.1:8000/alunos?id=a81e097f-9179-4efb-94c3-d506abb689bb
+  params:
+    - name: id
+      value: a81e097f-9179-4efb-94c3-d506abb689bb
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "nome": "Fulano",
+        "curso": "Informática para a Internet"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

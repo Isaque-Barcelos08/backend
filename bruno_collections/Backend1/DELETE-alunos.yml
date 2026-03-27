@@ -1,0 +1,19 @@
+info:
+  name: DELETE/alunos
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: http://127.0.0.1:8000/alunos?id=84dd1c03-341a-41e9-81b7-caea2de0108a
+  params:
+    - name: id
+      value: 84dd1c03-341a-41e9-81b7-caea2de0108a
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

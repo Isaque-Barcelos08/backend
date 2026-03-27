@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Formulário</title>
+</head>
+<body>
+    <h1>Exemplo de Formulário</h1>
+    <form method="POST" action="">
+	<label for="nome">Nome</label>
+	<input type="text" id="nome" name="nome" required>
+    <br>
+	<label for="email">Email</label>
+	<input type="email" id="email" name="email" required>
+	<br>
+    <label for="senha">Senha</label>
+	<input type="password" id="senha" name="senha" required>
+    <br>
+	<label for="fone">Celular com DDD</label>
+	<input type="tel" id="fone" name="fone" placeholder="11 99999-9999">
+    <br>
+	<label for="horario">Hora desejada</label>
+	<input type="time" id="horario" name="horario">
+	<br>
+	<label for="site">Seu site</label>
+	<input type="url" id="site" name="site">
+	<br>
+	<label for="nascimento">Data Nasc</label>
+	<input type="date" id="nascimento" name="nascimento">
+	<label for="cor">Cor favorita</label>
+	<input type="color" id="cor" name="cor">
+	<br>
+	<label for="filhos">Qtde Filhos</label>
+	<input type="number" id="filhos" name="filhos">
+	<label for="peso">Peso</label>
+	0<input type="range" id="peso" name="peso" min="0" max="200">200
+	<br>
+	<p>Sexo:</p>
+	<input type="radio" id="sexo-m" name="sexo" value="Masculino">
+	<label for="sexo-m">Masculino</label><br>
+	<input type="radio" id="sexo-f" name="sexo" value="Feminino">
+	<label for="sexo-f">Feminio</label>
+	<br>
+	<label for="estado">Estado</label>
+	<select id="estado" name="estado">
+		<option value="SP">SP</option>
+		<option value="RJ">RJ</option>
+		<option value="PB">PB</option>
+	</select>
+	<br>
+    <br>
+    <label for="interesses">Interesses pessoais</label>
+    <br>
+    <input type="checkbox" value="filmes" name="interesses">
+    <span>Filmes</span>
+    <br>
+    <br>
+    <input type="checkbox" value="leitura" name="interesses">
+    <span>Leitura</span>
+    <br>
+    <br>
+    <input type="checkbox" value="ciencia" name="interesses">
+    <span>Ciência</span>
+    <br>
+    <br>
+    <input type="checkbox" value="futebol" name="interesses">
+    <span>Futebol</span>
+    <br>
+    <br>
+	<label for="msg">Mensagem</label><br>
+	<textarea id="msg" name="msg" rows="4" cols="50"></textarea>
+	<br>
+    <input type="checkbox" value="" id="checkbox-1" name="com-copia">
+    <label for="checkbox-1">Quero receber uma cópia</label>
+    <br>
+    <br>
+	<input type="reset" value="Reset">
+	<input type="submit" value="Enviar">
+</form>
+</body>
+</html>
